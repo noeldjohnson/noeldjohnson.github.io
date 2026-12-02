@@ -9,6 +9,8 @@ permalink: /links/
 
 ## [GIS Data Sources](https://noeldjohnson.github.io/gis_links/)
 
+## [Economic History Data Sources](https://noeldjohnson.github.io/eh_data_links/)
+
 ## Economic History links
 
 * [The Economic History Association](https://eh.net/eha/)
