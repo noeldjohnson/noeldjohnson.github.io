@@ -53,6 +53,8 @@ Most published papers in economics post their data and code. Search by the paper
 
 [Project Tycho](https://www.tycho.pitt.edu/) (United States disease counts by city and state from 1888. Sign in needed)
 
+[A Medical History of British India](https://digital.nls.uk/indiapapers/) (National Library of Scotland. Manuscript sources on disease, public health and vaccination in British India. The data for my paper on the 1857 revolt and vaccination come from here)
+
 [The Human Mortality Database](https://www.mortality.org/) (death rates by country, Sweden from 1751. Free account needed)
 
 ## Books and print
